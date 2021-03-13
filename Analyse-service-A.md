@@ -1,36 +1,43 @@
-# Analyse du service [Nom service]
+# Besoins techniques
 
-Responsable : [nom de l'étudiant]
-
-Statut de l'étape : Pas commencée / en cours de réalisation / en cours d'évaluation / validée
-
-## Besoins techniques 
-
-Au départ du cahier des charges, lister les éléments qu'il faudra mettre en place (ex : serveur de fichier, base de données, ...).  Ces éléments doivent être génériques et ne pas encore identifier de solution précise (par ex.  ne pas mentionner à ce stade que vous allez déployer une DB MySQL) 
-
-## Identification et comparaison des solutions possibles
-
-Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
-
-## Choix et justification d'une solution
-
-Parmi les candidats identifiés plus haut, présenter celui qui a été choisi.  Indiquez quels éléments ont permis de sélectionner cette solution particulière, et mettez en avant en quoi elle convient spécifiquement au besoin client.  
-
-## Schéma du réseau WoodyToys
-
-<Lien permettant l'affichage du schéma global>
-
-Présenter et justifier l'agencement des éléments de ce service spécifique dans le schéma réseau global de l'infrastructure telle qu'elle pourrait être déployée dans l'entreprise.  
+Traduction du CdC en besoins techniques.  
 
 
-## Liste des tâches
+Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
 
-Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
+# Identification et comparaison des solutions possibles
 
-Ex : 
+Par ex : 
 
-- [] Installer le serveur, 
-- [] Limiter les requêtes aux clients internes
-- [] Ecrire le fichier de zone
-- [] Connecter la base de données au serveur web
-- [] ... 
+## Descriptif des solutions possibles
+- A. Solution Google Cloud : 2To pour 100 euros / an
+- B. Solution Cloud X : x To pour xx euros/an
+- C. Disque dur 1To + système backup : x euros
+- D. NAS de 1To : x euros 
+
+
+## Comparatif (non finalisé)
+
+| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
+|---   |---	|---	|---	|---	|
+| A     |   	|   	|   	|   	|
+| B  	|   	|   	|   	|   	|
+| C  	|   	|   	|   	|   	|
+| D  	|   	|   	|   	|   	|
+
+
+## Choix, descriptif précis et justification de la solution
+
+Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+
+
+## Eléments de configuration
+
+Pour installer la solution, voici les étapes qu'il faudra suivre : 
+
+- [x] Installer les disques durs dans les slots prévus. 
+- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
+- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
+- [ ] ... 
+- [ ] ... 
+
